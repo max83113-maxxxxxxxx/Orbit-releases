@@ -4,7 +4,11 @@ Orbit 是 Windows 11 x64 桌面資訊工具，提供日期時鐘、Codex 額度�
 
 此版本庫只提供下載與版本說明；Orbit 原始碼維持私人。
 
-目前公開測試版：**1.1.0**。
+目前公開測試版：**1.1.1**。
+
+本版修正上方通知按 X 關閉後主面板往上跑；通知新增、逐則關閉與全部略過時維持主面板位置，精簡上方標記清除也保持時鐘原位。貼近螢幕邊界、空間不足時仍保留必要可見性救援。
+
+Gmail 標題旁與鈴鐺數量旁各有小型「全部略過」：前者清除所有帳號目前保留的本機新信（每帳號最近 5 則），後者關閉目前待處理提醒，兩者互不連帶清除。不修改 Gmail 郵件或已讀狀態；操作期間新到的項目仍保留。
 
 精簡小時鐘本體維持約 108×64，時間固定在上方。新增「設定 → 基本 → 精簡資訊輪播」：開啟後每 6 秒輪播日期、Codex 額度、今日行程與 Gmail 本機新信摘要；滑鼠或鍵盤焦點停留會暫停，點擊進入對應頁。輪播預設關閉，未連接或資料過期會明確標示，不補假數值；Gmail 數量不是整個信箱未讀總數。
 
@@ -14,11 +18,11 @@ Orbit 是 Windows 11 x64 桌面資訊工具，提供日期時鐘、Codex 額度�
 
 修正設定調整後捲回頂端：同一分頁保留捲動位置與焦點，快速連續調整也不會互相覆蓋。等待時間保留 10 秒、30 秒、1 分鐘、3 分鐘、5 分鐘，預設 5 分鐘；操作 Orbit、停留、設定、登入與前景查詢期間不收合。
 
-使用者已授權本批直接發布，未另提供定位修正後逐項真人驗收結果。開發驗證：TypeScript 10 項、Rust 45 項（1 ignored）、桌面回歸 55 項與定位專項兩組通過；實際等待約 10.77 秒收合。隔離模擬不替代真實 Google、其他電腦、混合 DPI、睡眠喚醒或長時間驗收。
+使用者已授權本批直接發布，尚未另提供本批逐項真人驗收結果。開發驗證：TypeScript 10 項、Rust 47 項（1 ignored）、桌面回歸 55 項、通知專項 5 組與定位專項兩組通過；實際等待約 10.96 秒收合。隔離模擬不替代真實 Google、其他電腦、混合 DPI、睡眠喚醒或長時間驗收。
 
 ## 下載與開啟
 
-[下載 Orbit 1.1.0 免安裝 ZIP](https://github.com/max83113-maxxxxxxxx/Orbit-releases/releases/download/v1.1.0/Orbit_1.1.0_windows-x64-portable.zip) · [版本說明與 SHA-256](https://github.com/max83113-maxxxxxxxx/Orbit-releases/releases/tag/v1.1.0)
+[下載 Orbit 1.1.1 免安裝 ZIP](https://github.com/max83113-maxxxxxxxx/Orbit-releases/releases/download/v1.1.1/Orbit_1.1.1_windows-x64-portable.zip) · [版本說明與 SHA-256](https://github.com/max83113-maxxxxxxxx/Orbit-releases/releases/tag/v1.1.1)
 
 下載 Releases 中名稱包含 `windows-x64-portable.zip` 的檔案，完整解壓縮至你有寫入權限的資料夾，開啟 `Orbit.exe`。請保留同一資料夾中的 `binaries` 與 `orbit-portable.json`。GitHub 自動顯示的 Source code 壓縮檔只包含下載說明，請使用版本附件中的 Orbit ZIP。
 
